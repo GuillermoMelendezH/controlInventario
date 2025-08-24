@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+{% block content %}
+<br>
+<br>
+<br>
+<br>
+<div class="container">
+    <h1 style="color: blue;">Recepción de Equipos</h1>
+    <form method="POST" autocomplete="off">
+        {% csrf_token %}
+
+        <div class="form-group">
+            <label for="id_Descripcion" class="form-label">Descripcion</label> 
+            {{ form.Descripcion }}
+        </div>
+        <br>
+        <div class="form-group">
+            <label for="id_Precio" class="form-label">Precio</label> 
+            {{ form.Precio }}
+        </div>
+        <br>
+        <div class="form-group">
+            <label for="id_Anticipo" class="form-label">Anticipo</label> 
+            {{ form.Anticipo }}
+        </div>
+        <br>
+        <div class="form-group">
+            <label for="id_Nota" class="form-label">Nota</label> 
+            {{ form.Nota }}
+        </div>
+        <br>
+        <div class="form-group">
+            <label for="id_Equipo" class="form-label">Equipo</label> 
+            {{ form.Equipo }}
+        </div>
+        <br>
+        <div class="form-group">
+            <label for="id_Modelo" class="form-label">Modelo</label> 
+            {{ form.Modelo }}
+        </div>
+        <br>
+        <div class="form-group">
+            <label for="id_Estado" class="form-label">Estado</label> 
+            {{ form.Estado }}
+        </div>
+        <br>
+        <div class="form-group">
+            <label for="id_Entrega" class="form-label">Entrega</label> 
+            {{ form.Entrega }}
+        </div>
+        <br>
+        <div class="form-group">
+            <label for="id_Liquidacion" class="form-label">Liquidacion</label> 
+            {{ form.Liquidacion }}
+        </div>
+        <br>
+        <button type="submit" class="btn-pers mt-4">Agregar</button>
+    </form>
+</div>
+{% endblock %}

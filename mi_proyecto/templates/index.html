@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<div style="text-align: center;">
+    <h3 style="color: rgb(60, 30, 172);">Bienvenido al sofware</h3>
+        <br>
+        <h1 style="color: rgb(60, 30, 172);">Intercontrol</h1>
+    <img src="{% static 'body/inventario.png' %}" alt="imagen_principal" style="max-width: 80px; height: auto;">
+</div>
+<br>
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-6 mb-3">
+            <a href="/recepciones/agregar/" class="btn w-100 btn-pers">Agregar</a>
+        </div> 
+        <div class="col-md-6 mb-3">
+            <a href="/recepciones/" class="btn w-100 btn-pers">Ver Lista</a>
+        </div>
+    </div>
+</div>
+<style>
+    .btn-pers{
+        background-color: black;
+        color: white;
+        padding: 15px 0;
+        font-size: 1.7rem;
+        border-radius: 10px;
+    }
+
+    .btn-pers:hover{
+        background-color: chocolate;
+        color: yellow;
+    }
+    @media (max-width:750px){
+        .btn-pers{
+            font-size: 1rem;
+        }
+    }
+</style>
+{% endblock %}
